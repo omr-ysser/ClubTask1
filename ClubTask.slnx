@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClubTask.Api/ClubTask.Api.csproj" />
+  <Project Path="ClubTask.Application/ClubTask.Application.csproj" />
+  <Project Path="ClubTask.Domain/ClubTask.Domain.csproj" />
+  <Project Path="ClubTask.Infrastructure/ClubTask.Infrastructure.csproj" />
+</Solution>
